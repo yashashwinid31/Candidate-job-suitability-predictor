@@ -1,0 +1,198 @@
+[
+  {
+    "case_number": 1,
+    "pair_id": "PAIR_1317",
+    "job_role": "Product Manager",
+    "candidate_profile_type": "adjacent_partial",
+    "is_misclassification": true,
+    "actual_label": "Unsuitable (0)",
+    "predicted_label": "Partially Suitable (1)",
+    "class_probabilities": {
+      "Unsuitable (0)": 0.032,
+      "Partially Suitable (1)": 0.9569,
+      "Suitable (2)": 0.0111
+    },
+    "resume_input": "Career Objective: Seeking a challenging Backend Software Engineer opportunity. Experience: 3.5 years of professional experience as Backend Software Engineer. Education: B.A. in Marketing & Communications. Proficient in Docker, Jira, AWS, Communication, Product Management, Data Analysis. Collaborated with stakeholders to improve quality, efficiency, and measurable KPIs.",
+    "job_description": "Job Title: Product Manager\nDepartment: Product & Design\n\nWe are hiring a Product Manager to join our Product & Design team.\nMandatory Requirements:\n- Minimum 3 years of relevant industry experience.\n- Must have strong proficiency in: Product Management, Agile, Stakeholder Management, Communication, Amplitude.\n- Master's degree or MBA in Business Administration, Computer Science required.\n\nCore Responsibilities & Stack:\n- Hands-on experience with Jira, Data Analysis, SQL, Scrum.\n\nPreferred Qualifications:\n- Nice to have: Problem Solving, Presentation, Google Analytics.",
+    "matched_skills": [
+      "communication",
+      "data analysis",
+      "jira",
+      "product management"
+    ],
+    "missing_mandatory_requirements": [
+      "agile",
+      "scrum",
+      "sql",
+      "stakeholder management"
+    ],
+    "information_limitations": [],
+    "root_cause": "Overlapping cross-functional/adjacent skills (communication, data analysis, jira, product management) and lexical similarity caused the model to over-predict (1 vs actual 0), under-penalizing missing mandatory requirements (agile, scrum, sql).",
+    "proposed_improvement": "Add role-conditional skill weighting and explicit interaction/penalty features between domain alignment and mandatory requirement coverage."
+  },
+  {
+    "case_number": 2,
+    "pair_id": "PAIR_0841",
+    "job_role": "Data Scientist",
+    "candidate_profile_type": "missing_info_match",
+    "is_misclassification": true,
+    "actual_label": "Partially Suitable (1)",
+    "predicted_label": "Suitable (2)",
+    "class_probabilities": {
+      "Unsuitable (0)": 0.0046,
+      "Partially Suitable (1)": 0.039,
+      "Suitable (2)": 0.9563
+    },
+    "resume_input": "Role Focus: Data Scientist\nSkills: Data Analysis, Python, Machine Learning, NLP, Statistics\nExperience: 4.5 years of professional experience as Data Scientist.",
+    "job_description": "Job Title: Data Scientist\nDepartment: Data & AI\n\nWe are hiring a Data Scientist to join our Data & AI team.\nMandatory Requirements:\n- Minimum 2 years of relevant industry experience.\n- Must have strong proficiency in: Python, MySQL, Machine Learning, Statistics, Optuna.\n- Bachelor's degree in Computer Science, Data Science or related field required.\n\nCore Responsibilities & Stack:\n- Hands-on experience with Scikit-Learn, Data Visualization, NLP, Pandas.\n\nPreferred Qualifications:\n- Nice to have: Communication, AWS, Stakeholder Management.",
+    "matched_skills": [
+      "machine learning",
+      "nlp",
+      "python",
+      "statistics"
+    ],
+    "missing_mandatory_requirements": [
+      "data visualization",
+      "pandas",
+      "scikit-learn",
+      "sql"
+    ],
+    "information_limitations": [
+      "Resume text is sparse (21 words); undetected skills or credentials may still exist.",
+      "No formal educational degree was detected in the resume; qualification alignment is unverified.",
+      "Job description includes specialized/unseen terms (ai); absence of exact text match does not prove lack of capability."
+    ],
+    "root_cause": "Missing explicit resume metadata (experience years or degree omitted) caused median imputation to smooth over qualification/experience uncertainty, shifting boundary probabilities between adjacent classes (predicted 2 vs actual 1).",
+    "proposed_improvement": "Add section-aware confidence calibration and infer seniority cues from project scope when explicit years or degrees are absent."
+  },
+  {
+    "case_number": 3,
+    "pair_id": "PAIR_0897",
+    "job_role": "Product Manager",
+    "candidate_profile_type": "adjacent_partial",
+    "is_misclassification": true,
+    "actual_label": "Unsuitable (0)",
+    "predicted_label": "Partially Suitable (1)",
+    "class_probabilities": {
+      "Unsuitable (0)": 0.0453,
+      "Partially Suitable (1)": 0.9509,
+      "Suitable (2)": 0.0037
+    },
+    "resume_input": "PROFESSIONAL SUMMARY\nDetail-oriented Data Scientist with a track record of delivering high-impact projects.\nExperience: 3 years of professional experience as Data Scientist.\nCORE COMPETENCIES\nTechnical & Domain Skills: Leadership, Client Management, Data Analysis, Pandas, MySQL.\nWORK HISTORY\n- Led end-to-end initiatives utilizing Leadership and Client Management.\nEducation: B.Tech in Computer Science.",
+    "job_description": "Job Title: Product Manager\nDepartment: Product & Design\n\nWe are hiring a Product Manager to join our Product & Design team.\nMandatory Requirements:\n- Minimum 3 years of relevant industry experience.\n- Must have strong proficiency in: Product Management, Agile, Stakeholder Management, Communication.\n- Master's degree or MBA in Business Administration, Computer Science required.\n\nCore Responsibilities & Stack:\n- Hands-on experience with SQL, Data Analysis, Leadership, Scrum.\n\nPreferred Qualifications:\n- Nice to have: Problem Solving, Presentation, Google Analytics.",
+    "matched_skills": [
+      "data analysis",
+      "leadership",
+      "sql",
+      "stakeholder management"
+    ],
+    "missing_mandatory_requirements": [
+      "agile",
+      "communication",
+      "product management",
+      "scrum"
+    ],
+    "information_limitations": [],
+    "root_cause": "Overlapping cross-functional/adjacent skills (data analysis, leadership, sql, stakeholder management) and lexical similarity caused the model to over-predict (1 vs actual 0), under-penalizing missing mandatory requirements (agile, communication, product management).",
+    "proposed_improvement": "Add role-conditional skill weighting and explicit interaction/penalty features between domain alignment and mandatory requirement coverage."
+  },
+  {
+    "case_number": 4,
+    "pair_id": "PAIR_0141",
+    "job_role": "Data Scientist",
+    "candidate_profile_type": "missing_info_match",
+    "is_misclassification": true,
+    "actual_label": "Partially Suitable (1)",
+    "predicted_label": "Suitable (2)",
+    "class_probabilities": {
+      "Unsuitable (0)": 0.013,
+      "Partially Suitable (1)": 0.0626,
+      "Suitable (2)": 0.9243
+    },
+    "resume_input": "Role Focus: Data Scientist\nSkills: Python, Statistics, Numpy, SQL, NLP\nEducation: M.Tech in Data Science.",
+    "job_description": "Job Title: Data Scientist\nDepartment: Data & AI\n\nWe are hiring a Data Scientist to join our Data & AI team.\nMandatory Requirements:\n- Minimum 1 years of relevant industry experience.\n- Must have strong proficiency in: Python, SQL, Machine Learning, Statistics, MLflow.\n- Bachelor's degree in Computer Science, Data Science or related field required.\n\nCore Responsibilities & Stack:\n- Hands-on experience with Numpy, Business Intelligence, Data Visualization, Scikit-Learn.\n\nPreferred Qualifications:\n- Nice to have: Stakeholder Management, AWS, Spark.",
+    "matched_skills": [
+      "numpy",
+      "python",
+      "sql",
+      "statistics"
+    ],
+    "missing_mandatory_requirements": [
+      "data analysis",
+      "data visualization",
+      "machine learning",
+      "scikit-learn"
+    ],
+    "information_limitations": [
+      "Resume text is sparse (15 words); undetected skills or credentials may still exist.",
+      "Explicit years of work experience were not detected in the resume; experience sufficiency could not be confirmed.",
+      "Job description includes specialized/unseen terms (ai); absence of exact text match does not prove lack of capability."
+    ],
+    "root_cause": "Missing explicit resume metadata (experience years or degree omitted) caused median imputation to smooth over qualification/experience uncertainty, shifting boundary probabilities between adjacent classes (predicted 2 vs actual 1).",
+    "proposed_improvement": "Add section-aware confidence calibration and infer seniority cues from project scope when explicit years or degrees are absent."
+  },
+  {
+    "case_number": 5,
+    "pair_id": "PAIR_0293",
+    "job_role": "Backend Software Engineer",
+    "candidate_profile_type": "missing_info_match",
+    "is_misclassification": true,
+    "actual_label": "Partially Suitable (1)",
+    "predicted_label": "Suitable (2)",
+    "class_probabilities": {
+      "Unsuitable (0)": 0.0134,
+      "Partially Suitable (1)": 0.0713,
+      "Suitable (2)": 0.9152
+    },
+    "resume_input": "PROFESSIONAL SUMMARY\nDetail-oriented Backend Software Engineer with a track record of delivering high-impact projects.\n\nCORE COMPETENCIES\nTechnical & Domain Skills: Rest Api, Linux, Fastapi, Docker, SQL, Python.\nWORK HISTORY\n- Led end-to-end initiatives utilizing Rest Api and Linux.",
+    "job_description": "Position: Backend Software Engineer (Software Engineering)\nExperience Needed: 5-7 years\nEducation: Bachelor's degree in Computer Science, Information Technology or related field\nRequired Skills: Python, MySQL, Rest Api, GIT, Fastapi, Ci/Cd.\nBonus / Preferred: Communication, Kubernetes, Java.\nThe ideal candidate will collaborate across teams to deliver measurable business impact.",
+    "matched_skills": [
+      "fastapi",
+      "python",
+      "rest api",
+      "sql"
+    ],
+    "missing_mandatory_requirements": [
+      "ci/cd",
+      "git"
+    ],
+    "information_limitations": [
+      "Explicit years of work experience were not detected in the resume; experience sufficiency could not be confirmed.",
+      "No formal educational degree was detected in the resume; qualification alignment is unverified."
+    ],
+    "root_cause": "Missing explicit resume metadata (experience years or degree omitted) caused median imputation to smooth over qualification/experience uncertainty, shifting boundary probabilities between adjacent classes (predicted 2 vs actual 1).",
+    "proposed_improvement": "Add section-aware confidence calibration and infer seniority cues from project scope when explicit years or degrees are absent."
+  },
+  {
+    "case_number": 6,
+    "pair_id": "PAIR_0065",
+    "job_role": "Cloud & DevOps Engineer",
+    "candidate_profile_type": "junior_gap",
+    "is_misclassification": true,
+    "actual_label": "Suitable (2)",
+    "predicted_label": "Partially Suitable (1)",
+    "class_probabilities": {
+      "Unsuitable (0)": 0.0037,
+      "Partially Suitable (1)": 0.9097,
+      "Suitable (2)": 0.0866
+    },
+    "resume_input": "Candidate Profile: Cloud & DevOps Engineer\nExperience: 3.5 years of professional experience as Cloud & DevOps Engineer.\nEducation: B.Tech in Computer Science.\nKey Skills & Tools: AWS, GIT, Terraform, Python, Docker, Linux\nHighlights:\n- Applied AWS in production projects.\n- Applied GIT in production projects.\n- Applied Terraform in production projects.\n- Applied Python in production projects.\n- Applied Docker in production projects.",
+    "job_description": "Job Title: Cloud & DevOps Engineer\nDepartment: Cloud & Security\n\nWe are hiring a Cloud & DevOps Engineer to join our Cloud & Security team.\nMandatory Requirements:\n- Minimum 5 years of relevant industry experience.\n- Must have strong proficiency in: AWS, Docker, Kubernetes, Linux.\n- Bachelor's degree in Computer Science, Information Technology or related field required.\n\nCore Responsibilities & Stack:\n- Hands-on experience with CI/CD, GIT, Terraform, Network Security.\n\nPreferred Qualifications:\n- Nice to have: Communication, Microsoft Azure, Project Management.",
+    "matched_skills": [
+      "aws",
+      "devops",
+      "docker",
+      "git",
+      "linux",
+      "terraform"
+    ],
+    "missing_mandatory_requirements": [
+      "ci/cd",
+      "kubernetes",
+      "network security"
+    ],
+    "information_limitations": [],
+    "root_cause": "Borderline candidate sitting near the suitability tier threshold (experience gap or partial mandatory skill coverage amidst otherwise relevant background, compounded by rater boundary ambiguity).",
+    "proposed_improvement": "Use ordinal classification or probability-calibrated margin thresholds and flag borderline predictions for human review rather than hard discrete flips."
+  }
+]

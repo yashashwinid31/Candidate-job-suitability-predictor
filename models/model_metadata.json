@@ -1,0 +1,78 @@
+{
+  "selected_model": "Support Vector Machine",
+  "selection_criterion": "Highest 5-fold Stratified CV Macro-F1 (non-baseline)",
+  "best_params": {
+    "clf__C": 0.5,
+    "clf__class_weight": "balanced",
+    "clf__kernel": "rbf"
+  },
+  "cv_macro_f1": 0.8703,
+  "cv_macro_f1_std": 0.0282,
+  "test_accuracy": 0.9097,
+  "test_macro_precision": 0.916,
+  "test_macro_recall": 0.9053,
+  "test_macro_f1": 0.9096,
+  "train_macro_f1": 0.9021,
+  "train_test_f1_gap": -0.0075,
+  "train_rows": 1152,
+  "test_rows": 288,
+  "cleaning_stats": {
+    "raw_rows": 1492,
+    "removed_invalid_text": 7,
+    "removed_duplicates": 45,
+    "cleaned_inconsistent_exp_metadata": 8,
+    "final_clean_rows": 1440
+  },
+  "classification_report": {
+    "Unsuitable (0)": {
+      "precision": 0.9701492537313433,
+      "recall": 0.8783783783783784,
+      "f1-score": 0.9219858156028369,
+      "support": 74.0
+    },
+    "Partially Suitable (1)": {
+      "precision": 0.8461538461538461,
+      "recall": 0.8979591836734694,
+      "f1-score": 0.8712871287128713,
+      "support": 98.0
+    },
+    "Suitable (2)": {
+      "precision": 0.9316239316239316,
+      "recall": 0.9396551724137931,
+      "f1-score": 0.9356223175965666,
+      "support": 116.0
+    },
+    "accuracy": 0.9097222222222222,
+    "macro avg": {
+      "precision": 0.9159756771697071,
+      "recall": 0.905330911488547,
+      "f1-score": 0.9096317539707582,
+      "support": 288.0
+    },
+    "weighted avg": {
+      "precision": 0.9124392283596264,
+      "recall": 0.9097222222222222,
+      "f1-score": 0.9102266590613647,
+      "support": 288.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      65,
+      9,
+      0
+    ],
+    [
+      2,
+      88,
+      8
+    ],
+    [
+      0,
+      7,
+      109
+    ]
+  ],
+  "random_seed": 42,
+  "synthetic_data_disclosure": "Model trained and validated on synthetic data (SEED=42); metrics do not establish real-world hiring performance."
+}

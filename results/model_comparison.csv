@@ -1,0 +1,6 @@
+model_name,best_params,train_macro_f1,cv_macro_f1,cv_macro_f1_std,cv_accuracy,test_accuracy,test_macro_precision,test_macro_recall,test_macro_f1,test_weighted_f1,train_test_f1_gap
+Support Vector Machine,"{""clf__C"": 0.5, ""clf__class_weight"": ""balanced"", ""clf__kernel"": ""rbf""}",0.9021,0.8703,0.0282,0.8742,0.9097,0.916,0.9053,0.9096,0.9102,-0.0075
+HistGradientBoosting,"{""clf__learning_rate"": 0.1, ""clf__max_depth"": 4, ""clf__max_iter"": 120}",1.0,0.8668,0.024,0.8716,0.8715,0.8726,0.8673,0.8696,0.8721,0.1304
+Random Forest,"{""clf__class_weight"": null, ""clf__max_depth"": 14, ""clf__n_estimators"": 300}",0.999,0.8651,0.0185,0.8698,0.8924,0.8925,0.8883,0.8903,0.8923,0.1087
+Logistic Regression,"{""clf__C"": 3.0, ""clf__class_weight"": null}",0.8859,0.8644,0.0329,0.8681,0.875,0.8772,0.8674,0.8714,0.8753,0.0145
+Dummy Classifier (Baseline),"{""clf__strategy"": ""stratified""}",0.3397,0.3266,0.026,0.3368,0.3472,0.3393,0.3413,0.3399,0.3473,-0.0001
